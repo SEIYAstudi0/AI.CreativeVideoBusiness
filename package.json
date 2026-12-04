@@ -1,0 +1,9 @@
+{
+  "name": "seiya-studio-ai-agents",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SEIYA Studio - Render 3D & Denah Interaktif dengan 25 AI Agent (Gemini API via Vercel Serverless Function).",
+  "engines": {
+    "node": ">=18.x"
+  }
+}
